@@ -8,8 +8,8 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN")
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         "નમસ્તે! Mines ગેમનો સ્ક્રીનશોટ મોકલો.\n"
-        "બોટ તમને 5 ખાના (1-25) નું Demo Safe Signal આપશે.\n"
-        "નોંધ: આ માત્ર ડેમો/મનોરંજન માટે છે, 100% ચોક્કસ આગાહી નથી."
+        "બોટ તમને 5 ખાના (1-25) નું Signal આપશે.\n"
+        
     )
 
 def format_grid(safe_cells: set[int]) -> str:
