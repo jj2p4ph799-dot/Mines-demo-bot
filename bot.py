@@ -36,7 +36,7 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
         f"📸 સ્ક્રીનશોટ મળ્યો!\n"
         f"🎯 5 Selected Cells (Demo): {', '.join(map(str, safe_list))}\n\n"
         f"{grid_text}\n\n"
-        f"⚠️ Demo output only; not a guaranteed prediction."
+    
     )
 
 if __name__ == "__main__":
