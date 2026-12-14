@@ -34,7 +34,7 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.message.reply_text(
         f"📸 સ્ક્રીનશોટ મળ્યો!\n"
-        f"🎯 5 Selected Cells (Demo): {', '.join(map(str, safe_list))}\n\n"
+        f"🎯 5 Selected Cells : {', '.join(map(str, safe_list))}\n\n"
         f"{grid_text}\n\n"
     
     )
