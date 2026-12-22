@@ -7,7 +7,7 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
-        "નમસ્તે! Mines ગેમનો સ્ક્રીનશોટ મોકલો...\n"
+        "નમસ્તે! Mines ગેમનો સ્ક્રીનશોટ મોકલો.\n"
         "હું તમને AI ની મદદ થી સ્કેન કરી ને સૌથી સુરક્ષિત બોક્સ બતાવીશ.\n"
         
     )
