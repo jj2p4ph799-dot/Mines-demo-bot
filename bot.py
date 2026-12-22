@@ -19,9 +19,9 @@ def format_grid(safe_cells: set[int]) -> str:
         for c in range(1, 6):
             cell = r * 5 + c
             if cell in safe_cells:
-                line.append(f"✅{cell:02d}")
+                line.append("✅")
             else:
-                line.append(f"⬜{cell:02d}")
+                line.append("⬜")
         rows.append(" ".join(line))
     return "\n".join(rows)
 
