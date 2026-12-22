@@ -33,7 +33,7 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     grid_text = format_grid(set(safe_list))
 
     await update.message.reply_text(
-        f"📸 સ્ક્રીનશોટ મળ્યો!\n"
+        f"📸 સ્ક્રીનશોટ મળ્યો!મેં તમને આ રિજલ્ટ AI ની મદદ થી સ્કેન કરી ને આપ્યું છે આશા છે કે તે સાચું જ છે...\n"
         f"🎯 5 Selected Cells : {', '.join(map(str, safe_list))}\n\n"
         f"{grid_text}\n\n"
     
